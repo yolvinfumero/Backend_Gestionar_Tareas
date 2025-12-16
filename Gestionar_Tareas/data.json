@@ -1,0 +1,20 @@
+{
+    "id": [
+        1,
+        2,
+        3,
+        4
+    ],
+    "descripcion": [
+        "Ir al Supermercado",
+        "Hacer el Almuerzo",
+        "Limpiar la Casa",
+        "Visitar a la Tia"
+    ],
+    "completada": [
+        "SI",
+        "NO",
+        "NO",
+        "NO"
+    ]
+}
